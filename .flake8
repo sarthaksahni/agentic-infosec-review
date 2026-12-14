@@ -1,0 +1,19 @@
+[flake8]
+# pep8's 79 is dated; match common Black/ruff-style budgets.
+max-line-length = 120
+extend-ignore =
+    # Prefer Black-compatible wrapping (break before binary op).
+    W503,
+    # Line length enforced loosely via max-line-length; skip pedantic E501 noise on long tables/strings.
+    E501,
+exclude =
+    .git,
+    __pycache__,
+    .venv,
+    venv,
+    node_modules,
+    security-review,
+    skills/sec-library,
+per-file-ignores =
+    # Scripts intentionally mutate sys.path before local imports.
+    tools/scanners/*.py:E402

@@ -1,0 +1,25 @@
+[project]
+name = "infosec-review"
+version = "0.1.0"
+description = "LLM-host-agnostic, agent-operated infosec engagement framework"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+  { name = "Sarthak Sawhney", email = "sarthaksahni@gmail.com" },
+]
+maintainers = [
+  { name = "Sarthak Sawhney", email = "sarthaksahni@gmail.com" },
+]
+keywords = ["infosec", "security-review", "OWASP", "ASVS", "agent-skills"]
+urls = { Homepage = "https://github.com/sarthaksahni/infosec-review", Repository = "https://github.com/sarthaksahni/infosec-review", Issues = "https://github.com/sarthaksahni/infosec-review/issues" }
+
+[tool.infosec-review]
+author_github = "sarthaksahni"
+
+# flake8 reads `.flake8` by default; this mirrors it for tooling that
+# discovers config from pyproject (e.g. with flake8-pyproject).
+[tool.flake8]
+max-line-length = 120
+extend-ignore = ["W503", "E501"]
+exclude = [".git", "__pycache__", ".venv", "venv", "node_modules", "security-review", "skills/sec-library"]

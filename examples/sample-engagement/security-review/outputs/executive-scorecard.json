@@ -1,0 +1,61 @@
+{
+  "generated_at": "2026-12-14T13:05:50Z",
+  "commit_sha": "sample000deadbeef",
+  "grade_id": "NO_GO",
+  "gate_decision": "NO-GO",
+  "pointers": [
+    {
+      "id": "P1",
+      "label": "Release readiness",
+      "rating": "Critical",
+      "rationale": "Release gate is NO-GO (0 blocking-class signals).",
+      "related_risk_ids": []
+    },
+    {
+      "id": "P2",
+      "label": "Identity & access",
+      "rating": "OK",
+      "rationale": "No open High/Critical Confirmed/Likely in this area.",
+      "related_risk_ids": []
+    },
+    {
+      "id": "P3",
+      "label": "Application & data protection",
+      "rating": "OK",
+      "rationale": "No open High/Critical Confirmed/Likely in this area.",
+      "related_risk_ids": [
+        "SEC-05-001",
+        "SEC-07-001"
+      ]
+    },
+    {
+      "id": "P4",
+      "label": "Secrets & cryptography",
+      "rating": "OK",
+      "rationale": "No open High/Critical Confirmed/Likely in this area.",
+      "related_risk_ids": []
+    },
+    {
+      "id": "P5",
+      "label": "Supply chain & dependencies",
+      "rating": "OK",
+      "rationale": "No open High/Critical Confirmed/Likely in this area.",
+      "related_risk_ids": []
+    },
+    {
+      "id": "P6",
+      "label": "AI / LLM features",
+      "rating": "N/A",
+      "rationale": "No LLM / AI features in scope for this engagement.",
+      "related_risk_ids": []
+    },
+    {
+      "id": "P7",
+      "label": "Infrastructure & operations",
+      "rating": "OK",
+      "rationale": "No open High/Critical Confirmed/Likely in this area.",
+      "related_risk_ids": []
+    }
+  ],
+  "generator": "tools/compute_release_grade.py"
+}

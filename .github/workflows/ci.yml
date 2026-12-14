@@ -1,0 +1,58 @@
+name: CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install flake8
+        run: pip install flake8
+
+      - name: Compile Python tools
+        run: |
+          python -m py_compile tools/*.py tools/scanners/*.py \
+            skills/sec-internal-audit/scripts/*.py \
+            skills/sec-13-risk-register/scripts/*.py \
+            skills/sec-03-cve-intel/scripts/*.py \
+            skills/sec-12-verification/scripts/*.py
+
+      - name: Flake8
+        run: flake8 tools skills/sec-internal-audit/scripts skills/sec-13-risk-register/scripts
+
+      - name: Required attribution & grade assets
+        run: |
+          test -f NOTICE.md
+          test -f LICENSE
+          test -f AUTHORS.md
+          test -f CITATION.cff
+          test -f docs/hosts.md
+          for f in assessing-crosshair nogo-cracked-iron conditional-reinforced-gold go-titanium strong-aegis; do
+            test -f "assets/grades/${f}.jpg"
+          done
+          test -f skills/sec-14-ciso-report/assets/report-template.md
+          test -f skills/sec-14-ciso-report/references/release-grade.md
+          test -f skills/sec-14-ciso-report/references/executive-scorecard.md
+          test -f skills/sec-14-ciso-report/assets/SECRET-HARD-STOP.md
+          test -d examples/sample-engagement
+
+      - name: Compute grade on sample fixture
+        run: |
+          python tools/compute_release_grade.py \
+            --report examples/sample-engagement/security-review \
+            --commit sample000deadbeef \
+            --audit-mode full \
+            --llm-na \
+            --write
+          test -f examples/sample-engagement/security-review/outputs/release-grade.json
+          test -f examples/sample-engagement/security-review/outputs/executive-scorecard.json
+          python -c "import json; g=json.load(open('examples/sample-engagement/security-review/outputs/release-grade.json')); assert g['grade_id'] in ('NO_GO','CONDITIONAL_GO','GO','STRONG')"

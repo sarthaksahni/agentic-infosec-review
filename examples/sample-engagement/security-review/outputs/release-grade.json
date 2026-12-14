@@ -1,0 +1,17 @@
+{
+  "grade_id": "NO_GO",
+  "label": "NO-GO \u2014 cracked iron",
+  "gate_decision": "NO-GO",
+  "image": "grades/nogo-cracked-iron.jpg",
+  "commit_sha": "sample000deadbeef",
+  "previous_reviewed_commit": "n/a \u2014 full review",
+  "audit_mode": "full",
+  "commit_range": "n/a",
+  "executive_scorecard_path": "outputs/executive-scorecard.json",
+  "reasons": [
+    "release_blockers=['SEC-05-001']",
+    "phase_BLOCKED"
+  ],
+  "generated_at": "2026-12-14T13:05:50Z",
+  "generator": "tools/compute_release_grade.py"
+}

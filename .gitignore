@@ -1,0 +1,11 @@
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+# Engagement outputs in a target repo (not the sample fixture under examples/)
+/security-review/
+node_modules/
+__pycache__/
+*.pyc
+.venv/

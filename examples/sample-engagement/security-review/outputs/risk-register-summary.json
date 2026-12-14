@@ -1,0 +1,38 @@
+{
+  "generated": "2026-01-01",
+  "findings_total": 2,
+  "register_rows": 2,
+  "duplicates": 0,
+  "by_severity_all": {
+    "High": 1,
+    "Medium": 1
+  },
+  "by_severity_open": {
+    "High": 1,
+    "Medium": 1
+  },
+  "by_status": {
+    "Open": 2
+  },
+  "by_owasp_category": {
+    "A03": 1,
+    "A01": 1
+  },
+  "open_by_department": {
+    "Engineering": {
+      "High": 1,
+      "Medium": 1
+    }
+  },
+  "impact_basis": {
+    "Technical (business context not provided)": 2
+  },
+  "needs_verification": [],
+  "verification": {
+    "TRUE POSITIVE": 2
+  },
+  "unverified_critical_high": [],
+  "release_blockers": [
+    "SEC-05-001"
+  ]
+}

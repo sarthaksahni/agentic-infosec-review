@@ -1,0 +1,451 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Security review findings file (one per phase)",
+  "type": "object",
+  "required": [
+    "phase",
+    "generated_at",
+    "commit_sha",
+    "tools_run",
+    "tools_missing",
+    "findings"
+  ],
+  "properties": {
+    "phase": {
+      "type": "string",
+      "examples": [
+        "05-injection"
+      ]
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "commit_sha": {
+      "type": "string"
+    },
+    "tools_run": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "tools_missing": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "coverage_notes": {
+      "type": "string",
+      "description": "What was NOT reviewed in this phase and why"
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "phase",
+          "category_owasp",
+          "department",
+          "asset",
+          "description",
+          "evidence",
+          "confidence",
+          "likelihood_factors",
+          "impact_factors",
+          "existing_controls",
+          "recommended_fix",
+          "status"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^SEC-[0-9]{2}-[0-9]{3}$",
+            "description": "SEC-<phase>-<seq>, e.g. SEC-05-003 (phase 01-11)"
+          },
+          "title": {
+            "type": "string"
+          },
+          "phase": {
+            "type": "string",
+            "enum": [
+              "01-recon",
+              "02-deps",
+              "03-cve",
+              "04-secrets",
+              "05-injection",
+              "06-api",
+              "07-auth",
+              "08-frontend",
+              "09-llm",
+              "10-infra",
+              "11-dast"
+            ]
+          },
+          "category_owasp": {
+            "type": "string",
+            "enum": [
+              "A01:2025 Broken Access Control",
+              "A02:2025 Security Misconfiguration",
+              "A03:2025 Software Supply Chain Failures",
+              "A04:2025 Cryptographic Failures",
+              "A05:2025 Injection",
+              "A06:2025 Insecure Design",
+              "A07:2025 Authentication Failures",
+              "A08:2025 Software or Data Integrity Failures",
+              "A09:2025 Security Logging & Alerting Failures",
+              "A10:2025 Mishandling of Exceptional Conditions",
+              "Out of Top 10"
+            ]
+          },
+          "category_api": {
+            "type": "string",
+            "description": "OWASP API Security Top 10 2023 id if API-related, e.g. API1:2023 BOLA"
+          },
+          "cwe": {
+            "type": "string"
+          },
+          "cwe_source": {
+            "type": "string",
+            "enum": [
+              "tool",
+              "analyst"
+            ]
+          },
+          "department": {
+            "type": "string",
+            "enum": [
+              "Engineering - Backend",
+              "Engineering - Frontend",
+              "Engineering - Mobile",
+              "DevOps / Infrastructure",
+              "Security / IT",
+              "Product",
+              "Data / Analytics",
+              "Legal / Compliance",
+              "HR / People",
+              "Vendor Management",
+              "Leadership"
+            ]
+          },
+          "asset": {
+            "type": "string",
+            "description": "Affected component, route, package or system"
+          },
+          "description": {
+            "type": "string"
+          },
+          "attack_scenario": {
+            "type": "string"
+          },
+          "evidence": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": [
+                "type",
+                "ref"
+              ],
+              "properties": {
+                "type": {
+                  "enum": [
+                    "code",
+                    "config",
+                    "tool",
+                    "runtime",
+                    "attestation",
+                    "delegated-skill"
+                  ]
+                },
+                "ref": {
+                  "type": "string"
+                },
+                "excerpt": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "evidence_strength": {
+            "enum": [
+              "verified",
+              "attested"
+            ]
+          },
+          "confidence": {
+            "enum": [
+              "Confirmed",
+              "Likely",
+              "Needs verification"
+            ]
+          },
+          "advisory": {
+            "type": "object",
+            "description": "Only for dependency/CVE findings, copied verbatim from raw tool output",
+            "properties": {
+              "ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "package": {
+                "type": "string"
+              },
+              "installed_version": {
+                "type": "string"
+              },
+              "fixed_version": {
+                "type": "string"
+              },
+              "cvss": {
+                "type": "string"
+              },
+              "source_file": {
+                "type": "string"
+              },
+              "reachability": {
+                "enum": [
+                  "Reachable",
+                  "Not reachable",
+                  "Transitive - unknown",
+                  "Not analysed"
+                ]
+              }
+            }
+          },
+          "likelihood_factors": {
+            "type": "object",
+            "description": "OWASP Risk Rating values (0-9) from references in sec-10. Each must use an allowed option value.",
+            "required": [
+              "skill_level",
+              "motive",
+              "opportunity",
+              "size",
+              "ease_of_discovery",
+              "ease_of_exploit",
+              "awareness",
+              "intrusion_detection"
+            ],
+            "properties": {
+              "skill_level": {
+                "type": "integer"
+              },
+              "motive": {
+                "type": "integer"
+              },
+              "opportunity": {
+                "type": "integer"
+              },
+              "size": {
+                "type": "integer"
+              },
+              "ease_of_discovery": {
+                "type": "integer"
+              },
+              "ease_of_exploit": {
+                "type": "integer"
+              },
+              "awareness": {
+                "type": "integer"
+              },
+              "intrusion_detection": {
+                "type": "integer"
+              },
+              "rationale": {
+                "type": "string"
+              }
+            }
+          },
+          "impact_factors": {
+            "type": "object",
+            "required": [
+              "confidentiality",
+              "integrity",
+              "availability",
+              "accountability"
+            ],
+            "properties": {
+              "confidentiality": {
+                "type": "integer"
+              },
+              "integrity": {
+                "type": "integer"
+              },
+              "availability": {
+                "type": "integer"
+              },
+              "accountability": {
+                "type": "integer"
+              },
+              "financial_damage": {
+                "type": [
+                  "integer",
+                  "null"
+                ]
+              },
+              "reputation_damage": {
+                "type": [
+                  "integer",
+                  "null"
+                ]
+              },
+              "non_compliance": {
+                "type": [
+                  "integer",
+                  "null"
+                ]
+              },
+              "privacy_violation": {
+                "type": [
+                  "integer",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              }
+            }
+          },
+          "existing_controls": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "control",
+                "ref"
+              ],
+              "properties": {
+                "control": {
+                  "type": "string"
+                },
+                "ref": {
+                  "type": "string",
+                  "description": "file:line or 'UNVERIFIED'"
+                }
+              }
+            }
+          },
+          "recommended_fix": {
+            "type": "string"
+          },
+          "fix_effort": {
+            "enum": [
+              "Low",
+              "Medium",
+              "High"
+            ]
+          },
+          "status": {
+            "enum": [
+              "Open",
+              "In Progress",
+              "Mitigated - verified",
+              "Mitigated - unverified",
+              "Risk Accepted",
+              "False Positive",
+              "Duplicate"
+            ]
+          },
+          "duplicate_of": {
+            "type": "string"
+          },
+          "soc2_tsc": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "e.g. CC6.1, CC7.1"
+          },
+          "iso27001_annex_a": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "ISO/IEC 27001:2022 Annex A control ids, e.g. A.8.28"
+          },
+          "delegated_from": {
+            "type": "string",
+            "description": "Name of the specialist skill that surfaced this finding (e.g. variant-analysis), if any"
+          },
+          "asvs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^V[0-9]+\\.[0-9]+\\.[0-9]+$"
+            },
+            "description": "ASVS 5.0 requirement ids from sec-library/asvs/asvs-5.0.0.csv"
+          },
+          "verification": {
+            "type": "object",
+            "properties": {
+              "verdict": {
+                "enum": [
+                  "TRUE POSITIVE",
+                  "TRUE POSITIVE - lower impact",
+                  "FALSE POSITIVE",
+                  "INCONCLUSIVE"
+                ]
+              },
+              "ref": {
+                "type": "string"
+              },
+              "method": {
+                "enum": [
+                  "fp-check",
+                  "built-in checklist",
+                  "dast-retest"
+                ]
+              }
+            }
+          },
+          "treatment": {
+            "enum": [
+              "Mitigate",
+              "Accept",
+              "Transfer",
+              "Avoid"
+            ]
+          },
+          "residual_severity": {
+            "enum": [
+              "Critical",
+              "High",
+              "Medium",
+              "Low",
+              "Note",
+              "Not assessed"
+            ]
+          },
+          "target_date": {
+            "type": "string"
+          },
+          "verification_method_for_fix": {
+            "type": "string"
+          },
+          "acceptance": {
+            "type": "object",
+            "properties": {
+              "by": {
+                "type": "string"
+              },
+              "date": {
+                "type": "string"
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "review_date": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

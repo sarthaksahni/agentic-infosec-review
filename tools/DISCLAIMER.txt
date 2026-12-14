@@ -1,0 +1,76 @@
+================================================================================
+INFOSEC REVIEW — RESPONSIBILITY DISCLAIMER & TERMS OF USE
+================================================================================
+
+Provided by: Sarthak Sawhney
+Email: sarthaksahni@gmail.com
+GitHub: @sarthaksahni
+Repository: https://github.com/sarthaksahni/infosec-review
+Software / skill suite: Infosec Review (agent-operated infosec engagement framework)
+Licence: MIT (see LICENSE in the distribution); vendored materials under
+skills/sec-library/ keep their upstream licences. Full third-party citations:
+NOTICE.md (OWASP ASVS, Sentry/OWASP cheat sheets, Trail of Bits corpus,
+and external scanners such as OSV-Scanner, Gitleaks, Semgrep, Trivy, ZAP).
+
+BY USING THIS SKILL SUITE, TOOLING, SCRIPTS, REFERENCE LIBRARY, OR ANY DERIVED
+AGENT PROMPTS (“THE SOFTWARE”), YOU ACKNOWLEDGE AND AGREE TO ALL OF THE
+FOLLOWING:
+
+1. AS IS, NO WARRANTY
+   The Software is provided strictly “AS IS” and “AS AVAILABLE”, without warranty
+   of any kind, express or implied, including but not limited to warranties of
+   merchantability, fitness for a particular purpose, non-infringement, accuracy,
+   completeness, or uninterrupted availability.
+
+2. NO OWNERSHIP OF THIRD-PARTY PACKAGES OR HOSTS
+   Sarthak Sawhney does not own, control, or guarantee third-party packages,
+   scanners, container images, LLM providers, agent hosts (including but not
+   limited to Cursor, Claude, Copilot, ChatGPT, Gemini, or others), cloud
+   services, or operating-system tools that you or an agent may invoke while
+   using the Software. Their licences, privacy practices, bugs, and outages are
+   solely between you and those vendors.
+
+3. YOU OWN YOUR PROJECT RISK
+   You alone are responsible for: (a) choosing whether to run the Software
+   against any repository, system, or environment; (b) authorising scans,
+   interviews, and runtime checks; (c) reviewing all outputs before acting;
+   (d) protecting secrets and personal data; (e) complying with law, contracts,
+   and your employer’s policies. Any leak, outage, data loss, security incident,
+   failed audit, incorrect finding, missed vulnerability, or other impact on
+   your project, company, customers, or reputation is your responsibility.
+
+4. AI / AGENT LIMITATIONS
+   Outputs may be incomplete, wrong, or misleading. The Software does not
+   replace a licensed auditor, penetration tester, lawyer, or certified
+   ISO/SOC assessor. “Go / No-Go” and readiness language are decision aids only.
+
+5. NO LIABILITY
+   To the maximum extent permitted by applicable law, Sarthak Sawhney and any
+   contributors shall not be liable for any claim, damage, loss, cost, or
+   expense (including direct, indirect, incidental, special, consequential,
+   punitive, or lost profits) arising from or related to use of the Software,
+   inability to use it, reliance on its outputs, modifications you or others
+   make, or any third-party tool it suggests or invokes — whether in contract,
+   tort (including negligence), strict liability, or otherwise — even if advised
+   of the possibility of such damages.
+
+6. MODIFICATIONS ARE YOUR RESPONSIBILITY
+   You may use the Software as provided by Sarthak Sawhney. Any change,
+   fork, customisation, or integration you (or your agents) make — and any
+   impact of those changes — is entirely your responsibility. Sarthak Sawhney
+   is not responsible for modified copies.
+
+7. SECRETS AND SENSITIVE DATA
+   Scanners and agents may read source code, configs, and logs. You must ensure
+   you have authority to do so, and that secrets are handled per your policy.
+   The author is not liable for accidental exposure, commit of findings, or
+   exfiltration by tools, models, or operators you choose to run.
+
+8. ACCEPTANCE REQUIRED
+   Interactive setup will not store project paths or proceed with a guided run
+   until you explicitly accept this disclaimer. Continued use after acceptance
+   reaffirms these terms.
+
+IF YOU DO NOT AGREE, DO NOT USE THE SOFTWARE.
+
+================================================================================
