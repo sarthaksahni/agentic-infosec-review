@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Interactive setup for Infosec Review: disclaimer, source path, report path.
+"""Interactive setup for Agentic Infosec Review: disclaimer, source path, report path.
 
 Stores user settings under ~/.infosec-review/ (override with INFOSEC_REVIEW_HOME).
 """
@@ -16,8 +16,8 @@ from pathlib import Path
 AUTHOR = "Sarthak Sawhney"
 AUTHOR_EMAIL = "sarthaksahni@gmail.com"
 AUTHOR_GITHUB = "sarthaksahni"
-REPO_URL = "https://github.com/sarthaksahni/infosec-review"
-SUITE_NAME = "Infosec Review"
+REPO_URL = "https://github.com/sarthaksahni/agentic-infosec-review"
+SUITE_NAME = "Agentic Infosec Review"
 SETTINGS_VERSION = 1
 ACCEPTANCE_PHRASE = "I AGREE"
 

@@ -72,7 +72,7 @@ echo "- Commit: $SHA (uncommitted changes: $DIRTY files)"
 echo "- Skills root: $SKILLS_ROOT"
 echo "- Reviewer: AI-assisted review, owner sign-off required"
 echo "- Provided by: Sarthak Sawhney <sarthaksahni@gmail.com> (@sarthaksahni)"
-echo "- Repository: https://github.com/sarthaksahni/infosec-review"
+echo "- Repository: https://github.com/sarthaksahni/agentic-infosec-review"
 echo "- Licence: AS IS — see tools/DISCLAIMER.txt / LICENSE"
 echo
 echo "## Tool versions"

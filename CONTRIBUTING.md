@@ -1,7 +1,7 @@
 # Contributing
 
 **Maintainer:** Sarthak Sawhney \<sarthaksahni@gmail.com\> ([@sarthaksahni](https://github.com/sarthaksahni))  
-**Repository:** https://github.com/sarthaksahni/infosec-review
+**Repository:** https://github.com/sarthaksahni/agentic-infosec-review
 
 When adding a new vendored corpus or an external tool dependency, update **`NOTICE.md`** and the Acknowledgements section in **`README.md`**, and keep the upstream `LICENSE` / `SOURCE-NOTICE` beside the files.
 

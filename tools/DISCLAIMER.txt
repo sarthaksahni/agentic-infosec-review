@@ -5,8 +5,8 @@ INFOSEC REVIEW — RESPONSIBILITY DISCLAIMER & TERMS OF USE
 Provided by: Sarthak Sawhney
 Email: sarthaksahni@gmail.com
 GitHub: @sarthaksahni
-Repository: https://github.com/sarthaksahni/infosec-review
-Software / skill suite: Infosec Review (agent-operated infosec engagement framework)
+Repository: https://github.com/sarthaksahni/agentic-infosec-review
+Software / skill suite: Agentic Infosec Review (LLM security audit & engagement framework)
 Licence: MIT (see LICENSE in the distribution); vendored materials under
 skills/sec-library/ keep their upstream licences. Full third-party citations:
 NOTICE.md (OWASP ASVS, Sentry/OWASP cheat sheets, Trail of Bits corpus,

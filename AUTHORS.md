@@ -7,7 +7,7 @@
 | Name | **Sarthak Sawhney** |
 | Email | [sarthaksahni@gmail.com](mailto:sarthaksahni@gmail.com) |
 | GitHub | [@sarthaksahni](https://github.com/sarthaksahni) |
-| Repository | [https://github.com/sarthaksahni/infosec-review](https://github.com/sarthaksahni/infosec-review) |
+| Repository | [https://github.com/sarthaksahni/agentic-infosec-review](https://github.com/sarthaksahni/agentic-infosec-review) |
 
 Copyright (c) 2026 Sarthak Sawhney. Released under the MIT License (see `LICENSE`).
 

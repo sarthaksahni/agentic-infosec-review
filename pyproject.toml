@@ -1,7 +1,7 @@
 [project]
-name = "infosec-review"
+name = "agentic-infosec-review"
 version = "0.1.0"
-description = "LLM-host-agnostic, agent-operated infosec engagement framework"
+description = "Agentic infosec review and LLM security audit framework — OWASP ASVS/Top 10 evidence-gated engagement, CISO report, SOC 2 readiness"
 readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.10"
@@ -11,8 +11,22 @@ authors = [
 maintainers = [
   { name = "Sarthak Sawhney", email = "sarthaksahni@gmail.com" },
 ]
-keywords = ["infosec", "security-review", "OWASP", "ASVS", "agent-skills"]
-urls = { Homepage = "https://github.com/sarthaksahni/infosec-review", Repository = "https://github.com/sarthaksahni/infosec-review", Issues = "https://github.com/sarthaksahni/infosec-review/issues" }
+keywords = [
+  "infosec",
+  "security-audit",
+  "security-review",
+  "OWASP",
+  "ASVS",
+  "appsec",
+  "SAST",
+  "CISO",
+  "SOC2",
+  "LLM",
+  "agent-skills",
+  "Cursor",
+  "Claude",
+]
+urls = { Homepage = "https://github.com/sarthaksahni/agentic-infosec-review", Repository = "https://github.com/sarthaksahni/agentic-infosec-review", Issues = "https://github.com/sarthaksahni/agentic-infosec-review/issues" }
 
 [tool.infosec-review]
 author_github = "sarthaksahni"

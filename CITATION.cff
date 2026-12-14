@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: Infosec Review
+title: "Agentic Infosec Review"
 message: If you use this software, please cite it as below.
 type: software
 authors:
@@ -7,18 +7,23 @@ authors:
     given-names: Sarthak
     email: sarthaksahni@gmail.com
     alias: sarthaksahni
-repository-code: https://github.com/sarthaksahni/infosec-review
-url: https://github.com/sarthaksahni/infosec-review
+repository-code: https://github.com/sarthaksahni/agentic-infosec-review
+url: https://github.com/sarthaksahni/agentic-infosec-review
 license: MIT
 abstract: >-
-  LLM-host-agnostic, agent-operated infosec engagement framework —
-  repeatable, evidence-gated security reviews with leadership-grade artifacts.
+  Agentic infosec review and LLM security audit framework —
+  evidence-gated OWASP ASVS/Top 10 engagements with CISO-ready artifacts.
 keywords:
   - infosec
+  - security-audit
   - security-review
   - ASVS
-  - agent-skills
   - OWASP
+  - appsec
+  - LLM
+  - agent-skills
+  - CISO
+  - SOC2
 references:
   - type: software
     title: OWASP Application Security Verification Standard (ASVS)

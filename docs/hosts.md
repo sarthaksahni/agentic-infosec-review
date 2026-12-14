@@ -1,10 +1,10 @@
-# Running Infosec Review on different agent hosts
+# Running Agentic Infosec Review on different agent hosts
 
 The playbooks are **host-agnostic**. Packaging differs by product.
 
 ## Common (all hosts)
 
-1. Clone https://github.com/sarthaksahni/infosec-review  
+1. Clone https://github.com/sarthaksahni/agentic-infosec-review  
 2. Accept the disclaimer and set paths:
 
 ```bash

@@ -1,6 +1,6 @@
 # Third-party notices, citations & tool attributions
 
-**Infosec Review** is authored by Sarthak Sawhney ([@sarthaksahni](https://github.com/sarthaksahni)).  
+**Agentic Infosec Review** is authored by Sarthak Sawhney ([@sarthaksahni](https://github.com/sarthaksahni)).  
 This document lists (1) **vendored** materials shipped in this repository, (2) **external CLIs / packages** the skills invoke when installed on the operator’s machine, (3) **optional companion skills** we may delegate to, and (4) **standards / methodologies** we cite. Upstream licences remain binding for their respective components.
 
 ---
@@ -96,4 +96,4 @@ Cursor, Claude, Copilot, ChatGPT, Gemini, and other agent hosts or model provide
 4. For Apache-2.0 Sentry packaging: retain `sentry-security-review/LICENSE` and NOTICE/SOURCE-NOTICE.
 5. Do **not** imply OWASP, Sentry, Trail of Bits, Google, GitHub, Aqua, or Semgrep endorse this project.
 
-Questions: sarthaksahni@gmail.com · https://github.com/sarthaksahni/infosec-review
+Questions: sarthaksahni@gmail.com · https://github.com/sarthaksahni/agentic-infosec-review

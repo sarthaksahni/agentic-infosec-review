@@ -1,8 +1,10 @@
-# Infosec Review
+# Agentic Infosec Review
 
-**LLM-host-agnostic, agent-operated infosec engagement framework:** a repeatable, evidence-gated review methodology that an agent runs end-to-end against a target system, spanning technical and organisational assessment surfaces, and shipping leadership-grade artifacts — not chat advice and not tied to one vendor’s UI.
+**LLM security audit & infosec engagement framework** for Cursor, Claude, Copilot, and other AI agents — an evidence-gated **OWASP ASVS / Top 10** review that runs end-to-end against any application repo and ships **CISO-ready** artifacts (risk register, release grade, SOC 2 readiness), not chat advice.
 
-Packaged today as Agent Skills (+ optional subagents) installable into Cursor, Claude, and any host that can load the same skill/agent files. The durable core is the playbooks, schemas, scripts, and reference library.
+Keywords people search for: *infosec review*, *security audit*, *OWASP ASVS*, *SAST*, *secret scanning*, *CVE*, *SOC 2 readiness*, *CISO report*, *LLM agent security skills*.
+
+Packaged as Agent Skills (+ optional subagents). The durable core is playbooks, schemas, scanners, and a reference library — host-agnostic, product-agnostic.
 
 ## Author
 
@@ -11,7 +13,7 @@ Packaged today as Agent Skills (+ optional subagents) installable into Cursor, C
 | Name | **Sarthak Sawhney** |
 | Email | [sarthaksahni@gmail.com](mailto:sarthaksahni@gmail.com) |
 | GitHub | [@sarthaksahni](https://github.com/sarthaksahni) |
-| Repository | [https://github.com/sarthaksahni/infosec-review](https://github.com/sarthaksahni/infosec-review) |
+| Repository | [https://github.com/sarthaksahni/agentic-infosec-review](https://github.com/sarthaksahni/agentic-infosec-review) |
 
 See also `AUTHORS.md`, `CITATION.cff`, and **[`docs/hosts.md`](docs/hosts.md)** (Cursor / Claude / ChatGPT / Copilot).
 
